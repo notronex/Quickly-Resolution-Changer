@@ -18,11 +18,12 @@ Created by **ronexx**.
 
 ## ✨ Features
 
-* **Zero Dependencies:** Uses native Windows API via built-in PowerShell (no CRU, QRes, or background apps required).
-* **Single Portable File:** Just one `.bat` file you can keep on your Desktop.
-* **FullHD & 2K Presets:** Ready-to-use presets for both `1080p` and `1440p` monitors.
-* **Custom Resolution Mode:** Enter any custom width and height manually.
-* **Open Source & Safe:** 100% readable plain-text script with zero hidden executables.
+* **Auto-Launch & Auto-Restore (`v1.1.0`):** Launch your game right after switching resolution—the script tracks the game process and **automatically restores your original desktop resolution** as soon as you close the game.
+* **Saved Games List:** Drag and drop any `.exe` or Desktop shortcut (`.lnk`) once, and it stays saved in your launcher menu (`%LOCALAPPDATA%\QuicklyResolutionChanger\games.txt`).
+* **Built-in CS2 Quick Launch:** Start Counter-Strike 2 via Steam in one click.
+* **True DPI-Aware Detection:** Accurately detects your physical monitor resolution regardless of Windows display scaling (`100%`, `125%`, `150%`).
+* **FullHD & 2K Presets:** Ready-to-use presets for both `1080p` and `1440p` monitors, plus a **Custom Resolution** manual mode.
+* **Zero Dependencies & Open Source:** Uses native Windows API via built-in PowerShell (no CRU, QRes, or background apps required). 100% readable plain-text script.
 
 ---
 
@@ -55,10 +56,14 @@ Created by **ronexx**.
 
 ## 🚀 How to Use
 
-1. Download `QuicklyResolutionChanger.bat` from this repository.
-2. Double-click the file to launch the menu.
-3. Type the number corresponding to your desired resolution and press **Enter**.
-4. Your screen will switch immediately.
+1. Download `QuicklyResolutionChanger-v1.1.0.bat` from the [Releases](../../releases) page *(classic `v1.0.0` without game auto-launch is also available there)*.
+2. Double-click the file to open the menu.
+3. Choose your desired resolution (`1`–`9` or `0` for custom) and press **Enter**.
+4. In the **Auto-Launch Game** menu:
+   * Press `1` to just switch resolution without launching a game.
+   * Press `2` to launch **CS2** directly via Steam.
+   * Press `A` to add any game by dragging and dropping its `.exe` or Desktop shortcut (`.lnk`) into the window—it will be saved in your list for future sessions!
+5. Play your match—when you close the game, your screen will automatically return to its original resolution.
 
 > **💡 Tip for Stretched Resolutions:** Make sure GPU Scaling / Full-screen scaling is enabled in your **NVIDIA Control Panel** (*Adjust desktop size and position -> Full-screen*) or **AMD Software** (*Display -> Scaling Mode -> Full panel*) so the image stretches without black bars.
 
@@ -78,3 +83,4 @@ To unlock custom resolutions:
 ## ⭐ Support
 
 If this tool saved you time before matches, consider giving this repository a **Star ⭐**!
+
