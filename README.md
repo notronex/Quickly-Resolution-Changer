@@ -3,7 +3,8 @@
 ![Platform](https://shields.io)
 ![Language](https://shields.io)
 ![License](https://shields.io)
-![Downloads](https://img.shields.io/github/downloads/notronex/Quickly-Resolution-Changer/total?style=for-the-badge&color=brightgreen)
+![Downloads](https://shields.io)
+
 
 
 **Quickly Resolution Changer** is a lightweight, single-file Windows script designed for gamers (CS2, Valorant, Fortnite, Apex Legends) to switch between stretched (`4:3`, `5:4`, `16:10`) and native (`16:9`) screen resolutions in one click—without third-party software.
