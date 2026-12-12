@@ -1,9 +1,12 @@
 # 🖥️ Quickly Resolution Changer
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![License](https://shields.io)
-![Downloads](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Platform">
+  <img src="https://shields.io" alt="Language">
+  <img src="https://shields.io" alt="License">
+  <img src="https://shields.io" alt="Downloads">
+</p>
+
 
 
 
