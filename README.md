@@ -1,11 +1,10 @@
 # 🖥️ Quickly Resolution Changer
 
-<p>
-  <img src="https://shields.io" alt="Platform">
-  <img src="https://shields.io" alt="Language">
-  <img src="https://shields.io" alt="License">
-  <img src="https://shields.io" alt="Downloads">
-</p>
+![Platform](https://img.shields.io/badge/Platform-Windows_10_&_11-0078D6?style=for-the-badge)
+![Language](https://img.shields.io/badge/Script-Batch_&_PowerShell-4EAA25?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Downloads](https://img.shields.io/github/downloads/notronex/Quickly-Resolution-Changer/total?style=for-the-badge&color=brightgreen)
+
 
 
 
