@@ -56,7 +56,7 @@ Created by **ronexx**.
 
 ## 🚀 How to Use
 
-1. Download `QuicklyResolutionChanger-v1.1.0.bat` from the [Releases](../../releases) page *(classic `v1.0.0` without game auto-launch is also available there)*.
+1. Download `QuicklyResolutionChanger-v1.1.1.bat` from the [Releases](../../releases) page *(classic `v1.0.0` without game auto-launch is also available there)*.
 2. Double-click the file to open the menu.
 3. Choose your desired resolution (`1`–`9` or `0` for custom) and press **Enter**.
 4. In the **Auto-Launch Game** menu:
