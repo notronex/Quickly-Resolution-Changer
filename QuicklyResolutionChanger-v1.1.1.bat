@@ -1,5 +1,5 @@
 @echo off
-title Quickly Resolution Changer v1.1.0 (4:3 / 16:10 / Auto-Game)
+title Quickly Resolution Changer v1.1.1 (4:3 / 16:10 / Auto-Game)
 mode con: cols=65 lines=32
 color 0B
 
@@ -8,11 +8,11 @@ set "DATA_DIR=%LOCALAPPDATA%\QuicklyResolutionChanger"
 if not exist "%DATA_DIR%" mkdir "%DATA_DIR%" 2>nul
 set "GAMES_FILE=%DATA_DIR%\games.txt"
 
-:: Save true physical resolution ignoring Windows DPI scaling
-for /f "tokens=1,2" %%a in ('powershell -NoProfile -ExecutionPolicy Bypass -Command "Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public class G { [StructLayout(LayoutKind.Sequential)] public struct M { [MarshalAs(UnmanagedType.ByValTStr, SizeConst=32)] public string dmDeviceName; public short dmSpecVersion, dmDriverVersion, dmSize, dmDriverExtra; public int dmFields, dmPositionX, dmPositionY, dmDisplayOrientation, dmDisplayFixedOutput; public short dmColor, dmDuplex, dmYResolution, dmTTOption, dmCollate; [MarshalAs(UnmanagedType.ByValTStr, SizeConst=32)] public string dmFormName; public short dmLogPixels; public int dmBitsPerPel, dmPelsWidth, dmPelsHeight, dmDisplayFlags, dmDisplayFrequency; } [DllImport(\"user32.dll\")] public static extern bool EnumDisplaySettings(string d, int m, ref M dev); public static void P() { M m = new M(); m.dmSize = (short)Marshal.SizeOf(typeof(M)); if(EnumDisplaySettings(null, -1, ref m)) Console.WriteLine(m.dmPelsWidth + \" \" + m.dmPelsHeight); } }'; [G]::P()"') do (
-    set ORIG_W=%%a
-    set ORIG_H=%%b
-)
+:: Fast physical resolution detection via WMIC (instant, zero C# compile delay)
+for /f "tokens=2 delims==" %%a in ('wmic path Win32_VideoController get CurrentHorizontalResolution /value 2^>nul ^| find "="') do set "ORIG_W=%%a"
+for /f "tokens=2 delims==" %%a in ('wmic path Win32_VideoController get CurrentVerticalResolution /value 2^>nul ^| find "="') do set "ORIG_H=%%a"
+if "%ORIG_W%"=="" set "ORIG_W=1920"
+if "%ORIG_H%"=="" set "ORIG_H=1080"
 
 :MENU
 cls
